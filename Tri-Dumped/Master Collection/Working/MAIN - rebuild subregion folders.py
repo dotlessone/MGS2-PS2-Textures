@@ -25,8 +25,8 @@ DRY_RUN = False
 # Add the region folders you want to process here.
 PROCESS_REGION_FOLDERS = [
     "us",
-     #"eu",
-    #"jp",
+     "eu",
+    "jp",
 ]
 
 # Global manual conflict override:

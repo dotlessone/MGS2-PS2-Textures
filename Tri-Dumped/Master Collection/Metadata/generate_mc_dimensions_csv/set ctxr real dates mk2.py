@@ -19,7 +19,7 @@ from typing import Dict, List, Optional, Tuple
 SCRIPT_DIR = Path(__file__).resolve().parent
 
 METADATA_CSV = Path(
-    r"C:\Development\Git\MGS2-PS2-Textures\Tri-Dumped\Master Collection\Metadata\mgs2_mc_dimensions_including_override_folders.csv"
+    r"F:\Mod_Dev\MGS2\MGS2-PS2-Textures\Tri-Dumped\Master Collection\Metadata\mgs2_mc_dimensions_including_override_folders.csv"
 )
 
 EXE_NAME = "metal gear solid2.exe"

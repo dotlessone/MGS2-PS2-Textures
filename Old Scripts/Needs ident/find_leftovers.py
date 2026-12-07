@@ -11,8 +11,8 @@ from typing import Dict, List, Tuple
 # ==========================================================
 # CONFIG
 # ==========================================================
-DUMP_ROOT = Path(r"C:\Development\Git\MGS2-PS2-Textures\u - dumped from substance\dump")
-TRI_ROOT = Path(r"C:\Development\Git\MGS2-PS2-Textures\Tri-Dumped\Substance\US\TGA")
+DUMP_ROOT = Path(r"F:\Mod_Dev\MGS2\MGS2-PS2-Textures\u - dumped from substance\dump")
+TRI_ROOT = Path(r"F:\Mod_Dev\MGS2\MGS2-PS2-Textures\Tri-Dumped\Substance\US\TGA")
 
 OUTPUT_LOG = DUMP_ROOT / "tri_dump_sha1_matches.csv"
 

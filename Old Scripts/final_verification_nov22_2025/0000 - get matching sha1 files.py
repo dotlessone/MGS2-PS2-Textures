@@ -9,16 +9,16 @@ from PIL import Image
 # ==========================================================
 # CONFIGURATION
 # ==========================================================
-ROOT_DIR = r"C:\Development\Git\MGS2-PS2-Textures"
-DEST_DIR = r"C:\Development\Git\MGS2-PS2-Textures\final_verification_nov22_2025"
+ROOT_DIR = r"F:\Mod_Dev\MGS2\MGS2-PS2-Textures"
+DEST_DIR = r"F:\Mod_Dev\MGS2\MGS2-PS2-Textures\final_verification_nov22_2025"
 CONFLICT_DIR = os.path.join(DEST_DIR, "conflicted")
-DIMENSIONS_CSV = r"C:\Development\Git\MGS2-PS2-Textures\u - dumped from substance\mgs2_mc_dimensions.csv"
-PS2_DIMENSIONS_CSV = r"C:\Development\Git\MGS2-PS2-Textures\u - dumped from substance\mgs2_ps2_dimensions.csv"
-PCSX2_SHA1_LOG = r"C:\Development\Git\MGS2-PS2-Textures\pcsx2_dumped_sha1_log.csv"
+DIMENSIONS_CSV = r"F:\Mod_Dev\MGS2\MGS2-PS2-Textures\u - dumped from substance\mgs2_mc_dimensions.csv"
+PS2_DIMENSIONS_CSV = r"F:\Mod_Dev\MGS2\MGS2-PS2-Textures\u - dumped from substance\mgs2_ps2_dimensions.csv"
+PCSX2_SHA1_LOG = r"F:\Mod_Dev\MGS2\MGS2-PS2-Textures\pcsx2_dumped_sha1_log.csv"
 
-PASS1_CSV = r"C:\Development\Git\MGS2-PS2-Textures\pcsx2_mc_sha1_matches.csv"
-PASS2_CSV = r"C:\Development\Git\MGS2-PS2-Textures\pcsx2_tri_sha1_matches.csv"
-MANUAL_CSV = r"C:\Development\Git\MGS2-PS2-Textures\pcsx2_manual_sha1_matches.csv"
+PASS1_CSV = r"F:\Mod_Dev\MGS2\MGS2-PS2-Textures\pcsx2_mc_sha1_matches.csv"
+PASS2_CSV = r"F:\Mod_Dev\MGS2\MGS2-PS2-Textures\pcsx2_tri_sha1_matches.csv"
+MANUAL_CSV = r"F:\Mod_Dev\MGS2\MGS2-PS2-Textures\pcsx2_manual_sha1_matches.csv"
 
 EXCLUDE_DIRS = ["Self Remade", "Renamed Copies - Better LODs", "skateboarding", "realtime generated from w11_sbmr_ref_add_alp_ovl.bmp", "corrupt water", "z - BETA Textures - From Document", "z - trash"]
 
@@ -428,16 +428,16 @@ def check_external_wrong_dimensions(ps2_csv, root_dir, dest_dir, exclude_dirs):
     # Full-path blacklist (applies to all passes)
     # =====================================================
     FOLDER_BLACKLIST = [
-        r"C:\Development\Git\MGS2-PS2-Textures\x - document specific",
-        r"C:\Development\Git\MGS2-PS2-Textures\z - final rebuilt\BETA Textures - From Document",
-        r"C:\Development\Git\MGS2-PS2-Textures\b - sons of liberty",
+        r"F:\Mod_Dev\MGS2\MGS2-PS2-Textures\x - document specific",
+        r"F:\Mod_Dev\MGS2\MGS2-PS2-Textures\z - final rebuilt\BETA Textures - From Document",
+        r"F:\Mod_Dev\MGS2\MGS2-PS2-Textures\b - sons of liberty",
     ]
     FOLDER_BLACKLIST = [os.path.abspath(p).lower() for p in FOLDER_BLACKLIST]
 
     # =====================================================
     # Gather all known verified texture names
     # =====================================================
-    VERIFIED_DIR = r"C:\Development\Git\MGS2-PS2-Textures\final_verification_nov22_2025"
+    VERIFIED_DIR = r"F:\Mod_Dev\MGS2\MGS2-PS2-Textures\final_verification_nov22_2025"
     VERIFIED_DIR = os.path.abspath(VERIFIED_DIR).lower()
     verified_names = set()
     for root, _, files in os.walk(VERIFIED_DIR):

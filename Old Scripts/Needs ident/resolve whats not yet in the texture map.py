@@ -10,8 +10,8 @@ from typing import Dict, List, Optional, Set
 # ==========================================================
 # CONFIG
 # ==========================================================
-DUMP_ROOT = Path(r"C:\Development\Git\MGS2-PS2-Textures\u - dumped from substance\dump")
-FINAL_REBUILT_DIR = Path(r"C:\Development\Git\MGS2-PS2-Textures\Tri-Dumped\Substance\US\TGA")
+DUMP_ROOT = Path(r"F:\Mod_Dev\MGS2\MGS2-PS2-Textures\u - dumped from substance\dump")
+FINAL_REBUILT_DIR = Path(r"F:\Mod_Dev\MGS2\MGS2-PS2-Textures\Tri-Dumped\Substance\US\TGA")
 
 TEXTURE_MAP_CSV = Path(r"C:\Development\Git\MGS-Tri-Dumper\mgs2_texture_map.csv")
 SLOT_NUMBER_TO_NAME_CSV = Path(r"C:\Development\Git\MGS-Tri-Dumper\mgs3\extracted\SLOT\slot_number_to_name.csv")

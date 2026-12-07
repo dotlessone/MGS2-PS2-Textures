@@ -6,7 +6,7 @@ from collections import defaultdict
 from pathlib import Path
 
 CSV_PATH = Path(
-    r"C:\Development\Git\MGS2-PS2-Textures\Tri-Dumped\Master Collection\Metadata\mgs2_mc_tri_dumped_metadata.csv"
+    r"F:\Mod_Dev\MGS2\MGS2-PS2-Textures\Tri-Dumped\Master Collection\Metadata\mgs2_mc_tri_dumped_metadata.csv"
 )
 
 TARGET_COLUMN = "mc_tri_dumped_sha1"

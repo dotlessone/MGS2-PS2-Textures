@@ -7,7 +7,7 @@ import multiprocessing
 # ==========================================================
 # CONFIGURATION
 # ==========================================================
-TARGET_DIR = Path(r"C:\Development\Git\MGS2-PS2-Textures\Tri-Dumped\Master Collection")
+TARGET_DIR = Path(r"F:\Mod_Dev\MGS2\MGS2-PS2-Textures\Tri-Dumped\Master Collection")
 OUTPUT_LOG = Path("possible vanilla corruption issues.txt")
 
 SUSPICIOUS_RGB = {

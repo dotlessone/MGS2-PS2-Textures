@@ -13,7 +13,7 @@ from datetime import datetime, timezone, timedelta
 # ==========================================================
 # CONFIG
 # ==========================================================
-ROOT = Path(r"C:\Development\Git\MGS2-PS2-Textures\Tri-Dumped\Master Collection")
+ROOT = Path(r"F:\Mod_Dev\MGS2\MGS2-PS2-Textures\Tri-Dumped\Master Collection")
 MAX_WORKERS = os.cpu_count() or 8
 
 # Fixed timestamp: 2003-02-28 10:54:40 GMT-08:00

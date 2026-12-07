@@ -8,9 +8,9 @@ from pathlib import Path
 from typing import Iterable, Set, Tuple
 
 
-EU_ROOT = Path(r"C:\Development\Git\MGS2-PS2-Textures\Tri-Dumped\Document\EU")
-JP_ROOT = Path(r"C:\Development\Git\MGS2-PS2-Textures\Tri-Dumped\Document\JP")
-US_ROOT = Path(r"C:\Development\Git\MGS2-PS2-Textures\Tri-Dumped\Document\US")
+EU_ROOT = Path(r"F:\Mod_Dev\MGS2\MGS2-PS2-Textures\Tri-Dumped\Document\EU")
+JP_ROOT = Path(r"F:\Mod_Dev\MGS2\MGS2-PS2-Textures\Tri-Dumped\Document\JP")
+US_ROOT = Path(r"F:\Mod_Dev\MGS2\MGS2-PS2-Textures\Tri-Dumped\Document\US")
 
 MAX_WORKERS = max(4, os.cpu_count() or 4)
 HASH_CHUNK_SIZE = 8 * 1024 * 1024

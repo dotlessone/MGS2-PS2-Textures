@@ -1,5 +1,5 @@
-Dump root: C:\Development\Git\MGS2-PS2-Textures\u - dumped from substance\dump
-Final rebuilt dir: C:\Development\Git\MGS2-PS2-Textures\Tri-Dumped\Substance\US\TGA
+Dump root: F:\Mod_Dev\MGS2\MGS2-PS2-Textures\u - dumped from substance\dump
+Final rebuilt dir: F:\Mod_Dev\MGS2\MGS2-PS2-Textures\Tri-Dumped\Substance\US\TGA
 Texture map CSV: C:\Development\Git\MGS-Tri-Dumper\mgs2_texture_map.csv
 SLOT mapping CSV: C:\Development\Git\MGS-Tri-Dumper\mgs3\extracted\SLOT\slot_number_to_name.csv
 
@@ -156,6 +156,6 @@ wp73a
 wp74a
 wp75a
 
-All missing log: C:\Development\Git\MGS2-PS2-Textures\u - dumped from substance\dump\_final_rebuilt_missing_all.txt
-Leftover-stage missing log: C:\Development\Git\MGS2-PS2-Textures\u - dumped from substance\dump\_final_rebuilt_missing_leftover_stages_only.txt
-Padding-needed log: C:\Development\Git\MGS2-PS2-Textures\u - dumped from substance\dump\_final_rebuilt_padding_needed.csv
+All missing log: F:\Mod_Dev\MGS2\MGS2-PS2-Textures\u - dumped from substance\dump\_final_rebuilt_missing_all.txt
+Leftover-stage missing log: F:\Mod_Dev\MGS2\MGS2-PS2-Textures\u - dumped from substance\dump\_final_rebuilt_missing_leftover_stages_only.txt
+Padding-needed log: F:\Mod_Dev\MGS2\MGS2-PS2-Textures\u - dumped from substance\dump\_final_rebuilt_padding_needed.csv

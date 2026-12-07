@@ -7,7 +7,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 from typing import Dict, List
 
-ROOT = Path(r"C:\Development\Git\MGS2-PS2-Textures\Tri-Dumped\Document\Merged")
+ROOT = Path(r"F:\Mod_Dev\MGS2\MGS2-PS2-Textures\Tri-Dumped\Document\Merged")
 
 MAX_WORKERS = max(4, os.cpu_count() or 4)
 HASH_CHUNK_SIZE = 8 * 1024 * 1024

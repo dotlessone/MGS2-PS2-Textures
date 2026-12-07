@@ -17,12 +17,12 @@ MISSING_MC_OUTPUT_CSV = "missing_mc_sha1s.csv"
 MAX_WORKERS = max(4, os.cpu_count() or 4)
 
 METADATA_CSV = Path(
-    r"C:\Development\Git\MGS2-PS2-Textures\Tri-Dumped\Master Collection\Metadata\mgs2_mc_tri_dumped_metadata.csv"
+    r"F:\Mod_Dev\MGS2\MGS2-PS2-Textures\Tri-Dumped\Master Collection\Metadata\mgs2_mc_tri_dumped_metadata.csv"
 )
 
 BLASTLIST = {
-    Path(r"C:\Development\Git\MGS2-PS2-Textures\Tri-Dumped\Master Collection").resolve(),
-    Path(r"C:\Development\Git\MGS2-PS2-Textures\Tri-Dumped\todo").resolve(),
+    Path(r"F:\Mod_Dev\MGS2\MGS2-PS2-Textures\Tri-Dumped\Master Collection").resolve(),
+    Path(r"F:\Mod_Dev\MGS2\MGS2-PS2-Textures\Tri-Dumped\todo").resolve(),
 }
 
 PRINT_LOADS = True

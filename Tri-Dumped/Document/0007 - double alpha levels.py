@@ -11,7 +11,7 @@ from PIL import Image
 # ==========================================================
 # CONFIG
 # ==========================================================
-ROOT = Path(r"C:\Development\Git\MGS2-PS2-Textures\Tri-Dumped\Document\Merged")
+ROOT = Path(r"F:\Mod_Dev\MGS2\MGS2-PS2-Textures\Tri-Dumped\Document\Merged")
 MAX_WORKERS = max(4, os.cpu_count() or 4)
 
 

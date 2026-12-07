@@ -16,7 +16,7 @@ import time
 # ==========================================================
 # CONFIG
 # ==========================================================
-ROOT = Path(r"C:\Development\Git\MGS2-PS2-Textures\Tri-Dumped\Master Collection")
+ROOT = Path(r"F:\Mod_Dev\MGS2\MGS2-PS2-Textures\Tri-Dumped\Master Collection")
 CSV_PATH = ROOT / "Metadata" / "mgs2_ps2_sha1_version_dates.csv"
 
 MAX_WORKERS = os.cpu_count() or 8

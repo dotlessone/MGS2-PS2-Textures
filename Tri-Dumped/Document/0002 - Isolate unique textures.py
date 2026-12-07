@@ -10,22 +10,22 @@ from threading import Lock
 # ==========================================================
 # CONFIG
 # ==========================================================
-WORK_DIR = Path(r"C:\Development\Git\MGS2-PS2-Textures\Tri-Dumped\Document")
+WORK_DIR = Path(r"F:\Mod_Dev\MGS2\MGS2-PS2-Textures\Tri-Dumped\Document")
 
 SHA1_LIST_PATHS = [
-    r"C:\Development\Git\MGS2-PS2-Textures\Tri-Dumped\Sons of Liberty\USA\Sons of Liberty_USA_ALL_SHA1s.txt",
-    r"C:\Development\Git\MGS2-PS2-Textures\Tri-Dumped\Sons of Liberty\Spain\Sons of Liberty_Spain_ALL_SHA1s.txt",
-    r"C:\Development\Git\MGS2-PS2-Textures\Tri-Dumped\Sons of Liberty\Korea\Sons of Liberty_Korea_ALL_SHA1s.txt",
-    r"C:\Development\Git\MGS2-PS2-Textures\Tri-Dumped\Sons of Liberty\Japan (Premium)\Sons of Liberty_Japan (Premium)_ALL_SHA1s.txt",
-    r"C:\Development\Git\MGS2-PS2-Textures\Tri-Dumped\Sons of Liberty\Japan (Daini)\Sons of Liberty_Japan (Daini)_ALL_SHA1s.txt",
-    r"C:\Development\Git\MGS2-PS2-Textures\Tri-Dumped\Sons of Liberty\Japan\Sons of Liberty_Japan_ALL_SHA1s.txt",
-    r"C:\Development\Git\MGS2-PS2-Textures\Tri-Dumped\Sons of Liberty\Italy\Sons of Liberty_Italy_ALL_SHA1s.txt",
-    r"C:\Development\Git\MGS2-PS2-Textures\Tri-Dumped\Sons of Liberty\Europe (Demo)\Sons of Liberty_Europe (Demo)_ALL_SHA1s.txt",
-    r"C:\Development\Git\MGS2-PS2-Textures\Tri-Dumped\Sons of Liberty\Europe\Sons of Liberty_Europe_ALL_SHA1s.txt",
-    r"C:\Development\Git\MGS2-PS2-Textures\Tri-Dumped\Substance\EU\Substance_EU_ALL_SHA1s.txt",
-    r"C:\Development\Git\MGS2-PS2-Textures\Tri-Dumped\Substance\JP\Substance_JP_ALL_SHA1s.txt",
-    r"C:\Development\Git\MGS2-PS2-Textures\Tri-Dumped\Substance\KR\Substance_KR_ALL_SHA1s.txt",
-    r"C:\Development\Git\MGS2-PS2-Textures\Tri-Dumped\Substance\US\Substance_US_ALL_SHA1s.txt",
+    r"F:\Mod_Dev\MGS2\MGS2-PS2-Textures\Tri-Dumped\Sons of Liberty\USA\Sons of Liberty_USA_ALL_SHA1s.txt",
+    r"F:\Mod_Dev\MGS2\MGS2-PS2-Textures\Tri-Dumped\Sons of Liberty\Spain\Sons of Liberty_Spain_ALL_SHA1s.txt",
+    r"F:\Mod_Dev\MGS2\MGS2-PS2-Textures\Tri-Dumped\Sons of Liberty\Korea\Sons of Liberty_Korea_ALL_SHA1s.txt",
+    r"F:\Mod_Dev\MGS2\MGS2-PS2-Textures\Tri-Dumped\Sons of Liberty\Japan (Premium)\Sons of Liberty_Japan (Premium)_ALL_SHA1s.txt",
+    r"F:\Mod_Dev\MGS2\MGS2-PS2-Textures\Tri-Dumped\Sons of Liberty\Japan (Daini)\Sons of Liberty_Japan (Daini)_ALL_SHA1s.txt",
+    r"F:\Mod_Dev\MGS2\MGS2-PS2-Textures\Tri-Dumped\Sons of Liberty\Japan\Sons of Liberty_Japan_ALL_SHA1s.txt",
+    r"F:\Mod_Dev\MGS2\MGS2-PS2-Textures\Tri-Dumped\Sons of Liberty\Italy\Sons of Liberty_Italy_ALL_SHA1s.txt",
+    r"F:\Mod_Dev\MGS2\MGS2-PS2-Textures\Tri-Dumped\Sons of Liberty\Europe (Demo)\Sons of Liberty_Europe (Demo)_ALL_SHA1s.txt",
+    r"F:\Mod_Dev\MGS2\MGS2-PS2-Textures\Tri-Dumped\Sons of Liberty\Europe\Sons of Liberty_Europe_ALL_SHA1s.txt",
+    r"F:\Mod_Dev\MGS2\MGS2-PS2-Textures\Tri-Dumped\Substance\EU\Substance_EU_ALL_SHA1s.txt",
+    r"F:\Mod_Dev\MGS2\MGS2-PS2-Textures\Tri-Dumped\Substance\JP\Substance_JP_ALL_SHA1s.txt",
+    r"F:\Mod_Dev\MGS2\MGS2-PS2-Textures\Tri-Dumped\Substance\KR\Substance_KR_ALL_SHA1s.txt",
+    r"F:\Mod_Dev\MGS2\MGS2-PS2-Textures\Tri-Dumped\Substance\US\Substance_US_ALL_SHA1s.txt",
 ]
 
 MAX_WORKERS = max(4, os.cpu_count() or 4)
